@@ -7,7 +7,7 @@
 window.SHOW_USER_GENDER = $.extend({
 	male: ' [he]',
 	female: ' [she]',
-	unknown: ' [?]',
+	unknown: ' [they]',
 }, window.SHOW_USER_GENDER);
 
 mw.hook('wikipage.content').add(function(content) {

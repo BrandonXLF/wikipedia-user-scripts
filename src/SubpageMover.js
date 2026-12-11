@@ -98,7 +98,8 @@ $(function() {
 				reason: $('input[name="wpReason"]').val(),
 				movetalk: $('input[name="wpMovetalk"]').prop('checked') ? true : undefined,
 				noredirect: $('[name="wpLeaveRedirect"]').prop('checked') === false ? true : undefined,
-				watchlist: $('input[name="wpWatch"]').prop('checked') ? 'watch' : 'nochange',
+				watchlist: $('input[name="wpWatch"]').prop('checked') ? 'watch' : 'unwatch',
+				watchlistexpiry: $('select[name="wpWatchlistExpiry"]').prop('value')
 			};
 
 		if (!toTitle) {
